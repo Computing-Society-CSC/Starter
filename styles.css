@@ -4,3 +4,10 @@ main { max-width: 44rem; margin: 3rem auto; padding: 0 1rem; }
 h1 { font-size: clamp(2rem, 8vw, 4rem); line-height: 1.1; }
 .card { background: white; padding: 1rem; }
 a { color: #165856; }
+
+button { font: inherit; padding: 0.35rem 0.8rem; }
+
+#details {
+  background-color: darkgreen;
+  color: white;
+}
